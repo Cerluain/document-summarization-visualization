@@ -141,7 +141,7 @@ is the best cosine silhouette (K-Means) or the largest dendrogram merge gap (War
 
 **Key findings**
 - SBERT beats TF-IDF + LSA on every label-based metric (NMI, ARI, F1, purity) and on Precision@10, with both K-Means and Ward.
-- SBERT relies less on e-mail headers and signatures: removing them costs it 14% NMI, against 22% for TF-IDF + LSA.
+- SBERT depends less on e-mail headers and signatures: removing them costs it 14% NMI, against 22% for TF-IDF + LSA.
 - Ward works almost as well as K-Means on SBERT, but much worse on TF-IDF + LSA (ARI 0.11 vs 0.20).
 - The automatic k-selection methods disagree: silhouette picks 31–40 clusters and the Ward merge gap picks 5–9. Neither recovers the true 20, so we report k = 20 as the headline.
 - SBERT puts the 518 posts that are empty after cleaning into a cluster of their own. TF-IDF + LSA mixes them into a large catch-all cluster.
