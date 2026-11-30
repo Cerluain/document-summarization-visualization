@@ -172,3 +172,11 @@ in a browser. It shows UMAP maps for both representations. You can switch the co
 | Nov 17–23 | Clustering & choosing k | Leo · Shri Nithya |
 | Nov 24–30 | Evaluation | Nithyashree · Chandana |
 | Dec 1–9 | Visualization, RAG demo, final report | All |
+
+
+---
+
+## References
+
+- Reimers, N. and Gurevych, I. (2019). *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks*. EMNLP 2019. [arXiv:1908.10084](https://arxiv.org/abs/1908.10084)
+- [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) model card, Sentence-Transformers on Hugging Face
