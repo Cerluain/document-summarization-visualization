@@ -58,7 +58,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 | Stage | Approach |
 |:--|:--|
-| Representation | TF-IDF + LSA (100-d) vs SBERT (384-d, zero-shot) |
+| Representation | TF-IDF + LSA (100-d) vs SBERT ([`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), 384-d, zero-shot) |
 | Clustering | K-Means++ (5 seeds) and Agglomerative (Ward) |
 | Choosing k | Elbow, dendrogram gap, silhouette, plus fixed k = 20 |
 | Summarization | c-TF-IDF keywords and extractive summaries |
