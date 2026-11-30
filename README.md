@@ -12,7 +12,7 @@ Arizona State University · Prof. Hasan Davulcu<br>
 
 ---
 
-## 👥 Team
+## Team
 
 | Member | Role |
 |:--|:--|
@@ -23,18 +23,18 @@ Arizona State University · Prof. Hasan Davulcu<br>
 
 ---
 
-## 📑 Contents
-1. [Overview](#-overview)
-2. [Dataset](#-dataset)
-3. [Methods](#-methods)
-4. [Repository Structure](#-repository-structure)
-5. [How to Run](#-how-to-run)
-6. [Preliminary Results](#-preliminary-results)
-7. [Project Plan](#-project-plan)
+## Contents
+1. [Overview](#overview)
+2. [Dataset](#dataset)
+3. [Methods](#methods)
+4. [Repository Structure](#repository-structure)
+5. [How to Run](#how-to-run)
+6. [Preliminary Results](#preliminary-results)
+7. [Project Plan](#project-plan)
 
 ---
 
-## 🔍 Overview
+## Overview
 
 We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (**Sentence-BERT, `all-MiniLM-L6-v2`**) for clustering unlabeled documents, then summarize and visualize the clusters.
 
@@ -42,7 +42,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 ---
 
-## 📚 Dataset
+## Dataset
 
 | Property | Value |
 |:--|:--|
@@ -54,7 +54,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 ---
 
-## ⚙️ Methods
+## Methods
 
 | Stage | Approach |
 |:--|:--|
@@ -67,7 +67,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 ├── CODE/          Pipeline scripts (embed, analyze, figs, dash, run_all.sh)
@@ -79,7 +79,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
@@ -88,7 +88,7 @@ bash CODE/run_all.sh
 
 ---
 
-## 📊 Preliminary Results
+## Preliminary Results
 
 *Cleaned text · k = 20 · 11,314 posts · K-Means averaged over 5 seeds*
 
@@ -104,7 +104,7 @@ bash CODE/run_all.sh
 
 ---
 
-## 🗓️ Project Plan
+## Project Plan
 
 | Dates | Phase | Owner(s) |
 |:--|:--|:--|
