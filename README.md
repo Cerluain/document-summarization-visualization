@@ -63,7 +63,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 | Choosing k | Elbow, dendrogram gap, silhouette, plus fixed k = 20 |
 | Summarization | c-TF-IDF keywords and extractive summaries |
 | Visualization | UMAP maps, cluster × topic heatmap, HTML Cluster Explorer |
-| Stretch goal | RAG demo through ASU Voyager (planned, Dec 1–9) |
+| Stretch goal | Grounded RAG demo (`CODE/rag_demo.py`: FAISS/NumPy + SBERT vs TF-IDF+LSA + optional Cross-Encoder reranking + ASU Voyager / OpenAI-compatible LLM) |
 
 ---
 
@@ -79,6 +79,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 │   ├── summarize.py     c-TF-IDF keywords + extractive summaries per cluster
 │   ├── figures.py       UMAP maps, heatmap, metric / k-selection / runtime charts
 │   ├── dashboard.py     self-contained HTML Cluster Explorer
+│   ├── rag_demo.py      lean RAG demo (CLI + FastAPI web UI, SBERT vs TF-IDF+LSA)
 │   ├── utils.py         runtime + memory logging
 │   └── run_all.sh       runs everything in order
 ├── DATA/
@@ -89,6 +90,7 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 │   └── dashboard/       cluster_explorer.html (open in any browser)
 ├── contexts/            per-member notes for AI coding assistants
 ├── requirements.txt
+├── requirements-rag.txt optional RAG demo packages (faiss-cpu, openai, fastapi, uvicorn)
 └── README.md
 ```
 

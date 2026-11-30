@@ -6,6 +6,10 @@ This directory is for **AI agents** working on the **CSE 573 — From Sparse to 
 
 For each person working on the project, there is a `<their_name>.md` file in this directory. Agents should read the relevant collaborator file(s) before assisting a team member or coordinating work across phases.
 
+## Project Documents
+
+- [project_proposal.md](./project_proposal.md) — **Project Proposal** (*From Sparse to Contextual: Comparing TF-IDF and Transformer Embeddings for Document Clustering on 20 Newsgroups*) · Problem definition, dataset, methods, research/evaluation plan, timeline (Table II), and division of work (Table III).
+
 ## Team Context Files
 
 - [lakshmi_chandana_koyya.md](./lakshmi_chandana_koyya.md) — **Lakshmi Chandana Koyya** (*Chandana*) · Kickoff & data (Phase 01), Evaluation (Phase 04), Wrap-up (Phase 05)

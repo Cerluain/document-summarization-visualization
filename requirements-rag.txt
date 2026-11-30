@@ -1,0 +1,5 @@
+# Optional dependencies for CODE/rag_demo.py (on top of requirements.txt)
+faiss-cpu>=1.8          # exact cosine/IP vector index (NumPy fallback included)
+openai>=1.50            # OpenAI-compatible client (ASU Voyager, OpenAI, Ollama)
+fastapi>=0.115          # modern typed REST API + OpenAPI docs
+uvicorn>=0.30           # ASGI server for --serve web UI
