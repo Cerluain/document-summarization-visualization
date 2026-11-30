@@ -1,0 +1,5 @@
+representation,text,precision_at_10
+tfidf_lsa,raw,0.6969
+tfidf_lsa,cleaned,0.4977
+sbert,raw,0.7649
+sbert,cleaned,0.6457

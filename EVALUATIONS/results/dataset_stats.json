@@ -1,0 +1,29 @@
+{
+  "n_docs": 18846,
+  "n_topics": 20,
+  "docs_per_topic": {
+    "alt.atheism": 799,
+    "comp.graphics": 973,
+    "comp.os.ms-windows.misc": 985,
+    "comp.sys.ibm.pc.hardware": 982,
+    "comp.sys.mac.hardware": 963,
+    "comp.windows.x": 988,
+    "misc.forsale": 975,
+    "rec.autos": 990,
+    "rec.motorcycles": 996,
+    "rec.sport.baseball": 994,
+    "rec.sport.hockey": 999,
+    "sci.crypt": 991,
+    "sci.electronics": 984,
+    "sci.med": 990,
+    "sci.space": 987,
+    "soc.religion.christian": 997,
+    "talk.politics.guns": 910,
+    "talk.politics.mideast": 940,
+    "talk.politics.misc": 775,
+    "talk.religion.misc": 628
+  },
+  "raw_mean_words": 283.7,
+  "cleaned_mean_words": 181.6,
+  "cleaned_empty_docs": 515
+}

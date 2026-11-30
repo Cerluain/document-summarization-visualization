@@ -1,0 +1,862 @@
+[
+  {
+    "cluster": 0,
+    "size": 607,
+    "empty_post_share": 0.005,
+    "keywords": [
+      "player",
+      "game",
+      "year",
+      "pitcher",
+      "hit",
+      "team",
+      "baseball",
+      "hitter",
+      "run",
+      "season"
+    ],
+    "summary": [
+      "Even the best hitters can succeed only 2/5 of the time in their best years, but a great pitcher can throw lots of shutouts - taking all the players in their prime, they might throw 50 shutouts in a year.",
+      "Runs are scored while a team is batting, and an inning ends after the third out, so it would seem that making outs is bad while hitting home runs is good.",
+      "Players have tendencies to hit or pitch at certain levels, and these are usually somewhat consistent from year to year."
+    ],
+    "central_doc_ids": [
+      1293,
+      5059,
+      10801,
+      12811,
+      6610
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.914
+      },
+      {
+        "topic": "rec.sport.hockey",
+        "share": 0.058
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.005
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "size": 569,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "key",
+      "clipper",
+      "encryption",
+      "chip",
+      "government",
+      "nsa",
+      "algorithm",
+      "secure",
+      "escrow",
+      "security"
+    ],
+    "summary": [
+      "the Skipjack encryption algorithm F, an 80-bit family key that is common to all chips N, a 30-bit serial number (this length is subject to change) U, an 80-bit secret key that unlocks all messages encrypted with the chip",
+      "The Clipper Chip contains a classified single-key 64-bit block encryption algorithm called \"Skipjack.\" The algorithm uses 80 bit keys (compared with 56 for the DES) and has 32 rounds of scrambling (compared with 16 for the DES).",
+      "The law enforcement field thus contains the session key K encrypted under the unit key U concatenated with the serial number N, all encrypted under the family key F."
+    ],
+    "central_doc_ids": [
+      3043,
+      6021,
+      8488,
+      1865,
+      9720
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.crypt",
+        "share": 0.919
+      },
+      {
+        "topic": "sci.electronics",
+        "share": 0.026
+      },
+      {
+        "topic": "comp.windows.x",
+        "share": 0.009
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "size": 668,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "space",
+      "nasa",
+      "orbit",
+      "shuttle",
+      "launch",
+      "earth",
+      "mission",
+      "science",
+      "satellite",
+      "moon"
+    ],
+    "summary": [
+      "He charges NASA with appropriating an idea he created with the space agency in 1981 to form corporate advertising sponsorships on NASA spacecraft as a way to get funding for the space program.",
+      "The National Aeronautics and Space Administration (NASA) has a need for Pilot Astronaut Candidates and Mission Specialist Astronaut Candidates to support the Space Shuttle Program.",
+      "10- PACASTRO SIGNS LAUNCH RESERVATION WITH SWEDISH SPACE CORP PacAstro, a small launch firm in Herndon, Virginia announced in late February it had received a $6 M launch reservation contract from the Swedish Space Corp to launch a satellite on PacAstro's PA-2 launch vehicle."
+    ],
+    "central_doc_ids": [
+      1146,
+      9778,
+      3099,
+      8130,
+      9125
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.space",
+        "share": 0.823
+      },
+      {
+        "topic": "comp.graphics",
+        "share": 0.04
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.021
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "size": 704,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "sale",
+      "offer",
+      "shipping",
+      "condition",
+      "price",
+      "asking",
+      "sell",
+      "interested",
+      "manual",
+      "email"
+    ],
+    "summary": [
+      "I have the following CDs for sale, they are all in mint condition and are fairly hard to find.",
+      "Excellent condition 10 month old (proof available) Polk Monitor 4.6 bookshelf speakers are being offered for sale.",
+      "I have the following Canon items for sale, the condition is listed as numerical."
+    ],
+    "central_doc_ids": [
+      7514,
+      16832,
+      14339,
+      14005,
+      4112
+    ],
+    "top_topics": [
+      {
+        "topic": "misc.forsale",
+        "share": 0.825
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.031
+      },
+      {
+        "topic": "sci.electronics",
+        "share": 0.027
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "size": 898,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "thanks",
+      "advance",
+      "mail",
+      "hi",
+      "info",
+      "looking",
+      "help",
+      "email",
+      "information",
+      "reply"
+    ],
+    "summary": [
+      "Thanks in advance for the info.",
+      "The chemicals are gone Thanks for all the response",
+      "hahahahahahahahahahaha - thanks for that, I haven't laughed so much in ages!"
+    ],
+    "central_doc_ids": [
+      4324,
+      15044,
+      8668,
+      13921,
+      11061
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.graphics",
+        "share": 0.165
+      },
+      {
+        "topic": "comp.sys.ibm.pc.hardware",
+        "share": 0.112
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.111
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "size": 878,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "game",
+      "team",
+      "hockey",
+      "playoff",
+      "player",
+      "play",
+      "season",
+      "nhl",
+      "goal",
+      "fan"
+    ],
+    "summary": [
+      "The strike has, since mid-January, forced the St John's Maple Leafs hockey team to play their home games in other cities such as Toronto, Cornwall and Charlottetown.",
+      "1) game 4 against the Isles, 1985, led 4-2 after two, lead series 2-1, gave up 4 goals in the 3rd period, including the game winning goal in the last minute.",
+      "Don pointed out that Gilmour has never got less than 2 points or a goal in any game since he got 5 points in a game against St."
+    ],
+    "central_doc_ids": [
+      13962,
+      12716,
+      17704,
+      6321,
+      370
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.sport.hockey",
+        "share": 0.846
+      },
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.121
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.006
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "size": 3188,
+    "empty_post_share": 0.189,
+    "keywords": [
+      "mail",
+      "post",
+      "article",
+      "list",
+      "address",
+      "read",
+      "email",
+      "information",
+      "looking",
+      "pitt"
+    ],
+    "summary": [
+      "I send him numerous message asking for confirmation that the cpu was ship, or what address he send it to (to make sure it didn't get lost in the mail.) He never reply my mail.",
+      "I have setup a mail-based file server so that anyone interested in the list can obtain information as well as the entire archive of past articles, the membership listing and other information pertaining to the LightWave3D mailing list.",
+      "The article \"Introduction to the news.answers newsgroup\" carries a list of these sites; the article is posted regularly to news.answers."
+    ],
+    "central_doc_ids": [
+      10279,
+      4641,
+      16365,
+      9493,
+      5655
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.graphics",
+        "share": 0.074
+      },
+      {
+        "topic": "sci.med",
+        "share": 0.068
+      },
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.067
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "size": 609,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "car",
+      "engine",
+      "mile",
+      "ford",
+      "dealer",
+      "speed",
+      "auto",
+      "year",
+      "owner",
+      "drive"
+    ],
+    "summary": [
+      "Many cars sold here in Finland are *small* and *cheap* cars (at least when compared to other cars --- note that we have over 120 % car tax).",
+      "When _Car and Driver_ first reviewed the car in 1988, they marvelled at how Ford had put such a wimpy clutch and balky shifter into the car.",
+      "The car jolted forward, and bounced off the car in front of me -- no paint damage at all, but starting the car is a whole new ritual for me with that fangled pedal!"
+    ],
+    "central_doc_ids": [
+      357,
+      2936,
+      16733,
+      13372,
+      11306
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.autos",
+        "share": 0.806
+      },
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.061
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.048
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "size": 1627,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "law",
+      "gun",
+      "state",
+      "government",
+      "case",
+      "mean",
+      "year",
+      "fact",
+      "point",
+      "believe"
+    ],
+    "summary": [
+      "They ignore the fact that areas with the strictest gun control (NYC,DC) have the worst crime and areas with little gun control (VT,NH,ID) have very little crime in comparison.",
+      "Since neither of our countries has managed to remove criminals from society, in America we feel (and remember we have individual states that are larger than your country) that if the police cannot protect us then we must do so ourselves.",
+      "THE PRESIDENT: Well, the United States -- surely you would agree, that the United States, even as the last remaining superpower, has to act consistent with international law under some mandate of the United Nations."
+    ],
+    "central_doc_ids": [
+      3610,
+      15131,
+      1575,
+      14883,
+      5297
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.guns",
+        "share": 0.245
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.214
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.128
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "size": 605,
+    "empty_post_share": 0.005,
+    "keywords": [
+      "file",
+      "format",
+      "window",
+      "directory",
+      "program",
+      "gif",
+      "ftp",
+      "image",
+      "convert",
+      "help"
+    ],
+    "summary": [
+      ".SCI files are 320x200 files and .SCO files are 1024x768 files!",
+      "Or maybe somebody can tell me some ftp site for > some bmp files, like some scenery files, some animals files, > etc....",
+      "The biggest problem is that the .CLP files don't usually contain a palette, so you need to convert a .PIC with the right palette first (which creates a \"ram:picpal\" file), and then convert the .CLP files."
+    ],
+    "central_doc_ids": [
+      8866,
+      6450,
+      7895,
+      11474,
+      9747
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.graphics",
+        "share": 0.365
+      },
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.293
+      },
+      {
+        "topic": "comp.windows.x",
+        "share": 0.149
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "size": 439,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "fbi",
+      "koresh",
+      "batf",
+      "compound",
+      "child",
+      "waco",
+      "bd",
+      "gas",
+      "did",
+      "davidians"
+    ],
+    "summary": [
+      "Ideally, these questions could be asked at any investigation into the BATF's and FBI's participation at the WACO fiasco in hopes of being resolved and, hopefully, wake up the local news media that they are not getting the entire truth from the BATF and FBI.",
+      "3) Throughout the siege the FBI and BATF have be claiming that one of their biggest concerns was that Koresh and his followers would mass suicide.",
+      "FBI spokesmen are voicing the opinion that the David Koresh and the members of the Branch Davidians committed mass suicide."
+    ],
+    "central_doc_ids": [
+      2414,
+      17972,
+      1595,
+      15830,
+      17180
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.guns",
+        "share": 0.59
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.182
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.141
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "size": 451,
+    "empty_post_share": 0.004,
+    "keywords": [
+      "bike",
+      "ride",
+      "dod",
+      "riding",
+      "motorcycle",
+      "rider",
+      "road",
+      "rear",
+      "helmet",
+      "mile"
+    ],
+    "summary": [
+      "50 used dirt bikes, 50 used street bikes, 35 cars, and a big tent full of Outlandishly Fat Touring Bikes With Trailers were all squeezed in the parking lot.",
+      "I was a passenger on many bikes for the longest time before I started riding myelf, and I grew to hate long rides on sport bikes.",
+      "I took the dog in the left leg, and from the marks on the bike my leg was driven up the side of the bike with considerable force, making permanent marks on the plastic parts of the bike, and cracking one panel."
+    ],
+    "central_doc_ids": [
+      13887,
+      8693,
+      12477,
+      15470,
+      14589
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.967
+      },
+      {
+        "topic": "rec.autos",
+        "share": 0.016
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.011
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "size": 266,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "armenian",
+      "serdar",
+      "argic",
+      "turkish",
+      "muslim",
+      "turk",
+      "genocide",
+      "armenia",
+      "turkey",
+      "war"
+    ],
+    "summary": [
+      "There are Armenians who of course witnessed the Armenian genocide of 2.5 million Muslim people between 1914-1920 but their voices of truth are suppressed today in the hollow din of anti-Turkish/Muslim campaign by the ASALA/SDPA/ARF Terrorism and Revisionism Triangle of the fascist x-Soviet Armenian Government.",
+      "Anyway, the Armenians tore apart the Ottoman Empire's eastern provinces, massacred 2.5 million defenseless Turkish women, children and elderly people, burned thousands of Turkish and Kurdish villages and exterminated the entire Turkish population of the Armenian dictatorship between 1914-1920.",
+      "Memoirs of an Armenian Army Officer translated to English and published by a member of American \"Near East Relief Organization.\" Gives the whole account of the genocide of all Turkish and Moslem people in Armenia organized and executed by Armenian Government and Army."
+    ],
+    "central_doc_ids": [
+      6961,
+      3377,
+      7654,
+      18674,
+      6913
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.mideast",
+        "share": 0.932
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.019
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.019
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "size": 1221,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "god",
+      "christian",
+      "jesus",
+      "bible",
+      "christ",
+      "believe",
+      "faith",
+      "church",
+      "life",
+      "word"
+    ],
+    "summary": [
+      "Satan and his followers have rebelled against God, and are not \"children (=followers/redeemed) of God,\" but it doesn't mean that they were not once created by God, but chose to separate themselves from those who chose to follow God and His plan of salvation.",
+      "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
+      "It is only through faith that we even enter the family of ra> > God; \"For ye are all the children of God by faith in Christ Jesus.\" ra> > (Galatians 3:26)."
+    ],
+    "central_doc_ids": [
+      3839,
+      386,
+      2616,
+      18746,
+      7605
+    ],
+    "top_topics": [
+      {
+        "topic": "soc.religion.christian",
+        "share": 0.563
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.197
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.192
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "size": 1378,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "drive",
+      "card",
+      "mb",
+      "scsi",
+      "disk",
+      "mac",
+      "work",
+      "controller",
+      "problem",
+      "bus"
+    ],
+    "summary": [
+      "HARD DISK CONTROLLERS FOR RLL HARD DISK DRIVES AND FLOPPY DISK DRIVES WD1003-RA2, feature F001R - Hard disk controller card with an ST506/ST412 interface.",
+      "HARD DISK CONTROLLERS FOR MFM HARD DISK DRIVES AND FLOPPY DISK DRIVES WD1003-WA2, feature F003R - Hard disk controller card with an ST506/ST412 interface, full AT form factor.",
+      "HARD DISK CONTROLLERS FOR ESDI HARD DISK DRIVES - NO FLOPPY SUPPORT - WD1007A-WAH - This controller card will support up to 2 ESDI hard disk drives, 10 megabit per second data transfer rate and 1:1 interleave."
+    ],
+    "central_doc_ids": [
+      7256,
+      7261,
+      18295,
+      10922,
+      1391
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.sys.ibm.pc.hardware",
+        "share": 0.384
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.337
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.083
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "size": 219,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "homosexual",
+      "gay",
+      "sex",
+      "homosexuality",
+      "men",
+      "sexual",
+      "heterosexual",
+      "male",
+      "child",
+      "woman"
+    ],
+    "summary": [
+      "That homosexual men are overrepresented among child molesters (about 30% of child molestation is done by homosexual or bisexual men), while homosexual women don't appear to be similarly over- represented.",
+      "That homosexual men are extremely promiscuous, and homosexual women are, if any more promiscuous than heterosexual women, it's not by much.",
+      ": : >You might -- except that gay men are MUCH more promiscuous than : >straight men -- which shows how damaged and screwed up gay men are."
+    ],
+    "central_doc_ids": [
+      18642,
+      5430,
+      6366,
+      6839,
+      6137
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.507
+      },
+      {
+        "topic": "soc.religion.christian",
+        "share": 0.233
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.114
+      }
+    ]
+  },
+  {
+    "cluster": 16,
+    "size": 695,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "doctor",
+      "cause",
+      "patient",
+      "effect",
+      "disease",
+      "medical",
+      "treatment",
+      "problem",
+      "food",
+      "medicine"
+    ],
+    "summary": [
+      "Same thing with heart disease and cancer, if you suspect that you may have a problem with one of these diseases, don't use what I'm going to tell you or what you read in some book to avoid going to a doctor.",
+      "I tell my students that any patient who walks into their office with a complaint of chronic infection has to be worked up for vitamin A(along with the other factors that medicine already has on it's list of causes for chronic infection).",
+      "The above NATURAL Remedies can CURE both diagnosed AND UN- DIAGNOSED cancers, as well as PREVENT them, and also prevent and cure many other medical problems including heart- diseases."
+    ],
+    "central_doc_ids": [
+      3418,
+      4938,
+      11574,
+      12272,
+      15977
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.med",
+        "share": 0.799
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.035
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.026
+      }
+    ]
+  },
+  {
+    "cluster": 17,
+    "size": 1228,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "window",
+      "using",
+      "program",
+      "application",
+      "problem",
+      "running",
+      "run",
+      "do",
+      "help",
+      "server"
+    ],
+    "summary": [
+      "Resizing the window is done through the window manager; window managers can pay attention to the size hints your application places on the window, but there is no guarantee that the window manager will listen.",
+      "Also bundled in \"backdesk.zip\" is a program called \"WRUN\", which allows you to run windows applications from a DOS shell under WINDOWS instead of using the File Manager to run applications.",
+      "There are some cases in which particular window managers are known to do things wrong; checking for particular hints placed on the window by the window manager so that you can sidestep the problem may be appropriate in these cases."
+    ],
+    "central_doc_ids": [
+      451,
+      15935,
+      12807,
+      11065,
+      11077
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.windows.x",
+        "share": 0.484
+      },
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.29
+      },
+      {
+        "topic": "comp.graphics",
+        "share": 0.094
+      }
+    ]
+  },
+  {
+    "cluster": 18,
+    "size": 2181,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "look",
+      "work",
+      "line",
+      "need",
+      "lot",
+      "power",
+      "sure",
+      "got",
+      "problem",
+      "little"
+    ],
+    "summary": [
+      "Quality for the HP is very much dependent on paper quality - on 'standard' photo-copy paper the characters have slightly 'frayed' edges but on better quality 'distinction' type paper things look better.",
+      "Aids with simple compressors don't descriminate between energy in the low and high frequencies and can therefor 'compress' useful high frequency information because of high volume of low frequency components.",
+      "With the incorrect non single-point grounding of the neutral, if there is a short circuit from hot to neutral, the high short circuit current which may flow will cause a much higher voltage on the grounding conductor, which increases the possibility for shock or fire."
+    ],
+    "central_doc_ids": [
+      7137,
+      4066,
+      25,
+      252,
+      7615
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.electronics",
+        "share": 0.226
+      },
+      {
+        "topic": "rec.autos",
+        "share": 0.082
+      },
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.079
+      }
+    ]
+  },
+  {
+    "cluster": 19,
+    "size": 415,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "israel",
+      "arab",
+      "israeli",
+      "jew",
+      "jewish",
+      "palestinian",
+      "peace",
+      "war",
+      "state",
+      "territory"
+    ],
+    "summary": [
+      "Between Israel's anti-Palestinian/Gazan \"Final Solution\" and the Arab World's anti-Israel/jewish \"Final Solution\".",
+      "Have you ever seen Israel even entertain a policy to exclude non-Jews, let alone actually try to remove non-Jews from Israel?",
+      "Since there is justifiable worry by various parties that Israel and Arab/Palestinian \"final solution\" intentions exist, isn't it important that BOTH Israeli *and* Palestinian/Gazan \"rights\" be secured?"
+    ],
+    "central_doc_ids": [
+      11212,
+      17298,
+      4968,
+      18457,
+      14386
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.mideast",
+        "share": 0.916
+      },
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.022
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.019
+      }
+    ]
+  }
+]

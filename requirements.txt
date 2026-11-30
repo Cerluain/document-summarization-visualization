@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+nltk>=3.8
+sentence-transformers>=2.7
+torch>=2.2
+umap-learn>=0.5.5
+matplotlib>=3.8
+seaborn>=0.13
+psutil>=5.9

@@ -63,16 +63,31 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 | Choosing k | Elbow, dendrogram gap, silhouette, plus fixed k = 20 |
 | Summarization | c-TF-IDF keywords and extractive summaries |
 | Visualization | UMAP maps, cluster × topic heatmap, HTML Cluster Explorer |
-| Stretch goal | RAG demo through ASU Voyager |
+| Stretch goal | RAG demo through ASU Voyager (planned, Dec 1–9) |
 
 ---
 
 ## Repository Structure
 
 ```
-├── CODE/          Pipeline scripts (embed, analyze, figs, dash, run_all.sh)
-├── DATA/          Dataset download and preprocessing instructions
-├── EVALUATIONS/   Results (JSON/CSV), figures, interactive dashboard
+├── CODE/
+│   ├── config.py        paths, seeds, k grid, model names
+│   ├── preprocess.py    Phase 01: load 20NG, build aligned raw + cleaned text
+│   ├── embed.py         Phase 02: TF-IDF + LSA (100-d) and SBERT (384-d) vectors
+│   ├── cluster.py       Phase 03: k-selection (elbow / silhouette / Ward gap), K-Means x 5 seeds, Ward
+│   ├── evaluate.py      Phase 04: Purity, NMI, ARI, pairwise P/R/F1, silhouette, P@10, robustness, cost
+│   ├── summarize.py     c-TF-IDF keywords + extractive summaries per cluster
+│   ├── figures.py       UMAP maps, heatmap, metric / k-selection / runtime charts
+│   ├── dashboard.py     self-contained HTML Cluster Explorer
+│   ├── utils.py         runtime + memory logging
+│   └── run_all.sh       runs everything in order
+├── DATA/
+│   └── README.md        dataset description, download and preprocessing steps
+├── EVALUATIONS/
+│   ├── results/         CSV / JSON results of all 16 setups (see EVALUATIONS/README.md)
+│   ├── figures/         PNG charts used in the slides
+│   └── dashboard/       cluster_explorer.html (open in any browser)
+├── contexts/            per-member notes for AI coding assistants
 ├── requirements.txt
 └── README.md
 ```
@@ -81,26 +96,70 @@ We compare a classical pipeline (**TF-IDF + LSA**) with a transformer pipeline (
 
 ## How to Run
 
+Tested with Python 3.11 and 3.14.
+
 ```bash
 pip install -r requirements.txt
 bash CODE/run_all.sh
 ```
 
+On first run the script downloads 20 Newsgroups (about 14 MB) through scikit-learn,
+the `all-MiniLM-L6-v2` model (about 90 MB) and WordNet. On an Apple-silicon laptop
+the full pipeline takes about 10 minutes (SBERT encoding is about 3.5 minutes of that).
+Every step can also be run on its own, e.g. `cd CODE && python evaluate.py`.
+
+**Experimental design:** 2 representations × 2 text versions × 2 algorithms × 2 k choices = **16 setups**.
+K-Means uses 5 fixed seeds (mean ± std). Ward is deterministic. The *selected k*
+is the best cosine silhouette (K-Means) or the largest dendrogram merge gap (Ward), over k = 5…40.
+
 ---
 
 ## Preliminary Results
 
-*Cleaned text · k = 20 · 11,314 posts · K-Means averaged over 5 seeds*
+*All 18,846 posts · cleaned text · k = 20 · K-Means mean ± std over 5 seeds · Ward single run*
 
-| Representation | NMI | ARI | Pairwise F1 | Precision@10 |
+| Representation | Algorithm | NMI | ARI | Pairwise F1 | Purity | Precision@10 |
+|:--|:--|:--:|:--:|:--:|:--:|:--:|
+| **SBERT** | K-Means | **0.505 ± 0.010** | **0.341 ± 0.018** | **0.376 ± 0.017** | **0.520 ± 0.015** | **0.646** |
+| **SBERT** | Ward | 0.505 | 0.310 | 0.350 | 0.518 | 0.646 |
+| TF-IDF + LSA | K-Means | 0.404 ± 0.026 | 0.201 ± 0.013 | 0.250 ± 0.011 | 0.424 ± 0.029 | 0.498 |
+| TF-IDF + LSA | Ward | 0.345 | 0.107 | 0.170 | 0.341 | 0.498 |
+
+**Robustness: drop in NMI from raw to cleaned text (K-Means, k = 20)**
+
+| Representation | NMI raw | NMI cleaned | Drop | P@10 drop |
 |:--|:--:|:--:|:--:|:--:|
-| **SBERT** | **0.53** | **0.36** | **0.40** | **0.64** |
-| TF-IDF + LSA | 0.40 | 0.20 | 0.25 | 0.48 |
+| SBERT | 0.588 | 0.505 | **14%** | **16%** |
+| TF-IDF + LSA | 0.516 | 0.404 | 22% | 29% |
+
+**Cost (cleaned text)**
+
+| | Embedding time | Dim | K-Means fit (k = 20) |
+|:--|:--:|:--:|:--:|
+| TF-IDF + LSA | 2.5 s | 100 | 0.2 s |
+| SBERT | 89 s (Apple MPS GPU) | 384 | 0.9 s |
 
 **Key findings**
-- SBERT beats TF-IDF + LSA on every label metric.
-- SBERT depends less on e-mail headers: NMI drops 12% after cleaning, vs 23% for TF-IDF.
-- SBERT takes about 42× more compute time.
+- SBERT beats TF-IDF + LSA on every label-based metric (NMI, ARI, F1, purity) and on Precision@10, with both K-Means and Ward.
+- SBERT relies less on e-mail headers and signatures: removing them costs it 14% NMI, against 22% for TF-IDF + LSA.
+- Ward works almost as well as K-Means on SBERT, but much worse on TF-IDF + LSA (ARI 0.11 vs 0.20).
+- The automatic k-selection methods disagree: silhouette picks 31–40 clusters and the Ward merge gap picks 5–9. Neither recovers the true 20, so we report k = 20 as the headline.
+- SBERT puts the 518 posts that are empty after cleaning into a cluster of their own. TF-IDF + LSA mixes them into a large catch-all cluster.
+- Error analysis: closely related topics (IBM vs Mac hardware) share a cluster about 28–33% of the time with either representation, while unrelated topics (forsale vs religion) almost never do (SBERT 0.5%, TF-IDF 2.1%).
+- Cost: SBERT is about **35× slower** to embed. Clustering time is similar.
+
+Full tables are in [`EVALUATIONS/results`](EVALUATIONS/results), charts in [`EVALUATIONS/figures`](EVALUATIONS/figures).
+
+### Visualization
+
+| | |
+|:--:|:--:|
+| ![metrics](EVALUATIONS/figures/1_metrics_k20_cleaned.png) | ![robustness](EVALUATIONS/figures/2_robustness_raw_vs_cleaned.png) |
+| ![umap](EVALUATIONS/figures/4_umap_clusters.png) | ![heatmap](EVALUATIONS/figures/6_cluster_topic_heatmap.png) |
+
+**Cluster Explorer:** download and open
+[`EVALUATIONS/dashboard/cluster_explorer.html`](EVALUATIONS/dashboard/cluster_explorer.html)
+in a browser. It shows UMAP maps for both representations. You can switch the colouring between cluster and true topic, hover a point to read the post, and click a cluster to see its c-TF-IDF keywords, extractive summary and topic mix.
 
 ---
 

@@ -1,0 +1,34 @@
+{
+  "tfidf_lsa_raw": {
+    "elbow": 18,
+    "silhouette_kmeans": 40,
+    "silhouette_ward": 40,
+    "ward_merge_gap": 5,
+    "kmeans": 40,
+    "ward": 5
+  },
+  "tfidf_lsa_cleaned": {
+    "elbow": 23,
+    "silhouette_kmeans": 40,
+    "silhouette_ward": 38,
+    "ward_merge_gap": 9,
+    "kmeans": 40,
+    "ward": 9
+  },
+  "sbert_raw": {
+    "elbow": 20,
+    "silhouette_kmeans": 12,
+    "silhouette_ward": 10,
+    "ward_merge_gap": 5,
+    "kmeans": 12,
+    "ward": 5
+  },
+  "sbert_cleaned": {
+    "elbow": 17,
+    "silhouette_kmeans": 31,
+    "silhouette_ward": 6,
+    "ward_merge_gap": 6,
+    "kmeans": 31,
+    "ward": 6
+  }
+}

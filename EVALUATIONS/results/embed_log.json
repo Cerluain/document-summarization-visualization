@@ -1,0 +1,30 @@
+{
+  "tfidf_lsa_raw": {
+    "seconds": 5.544,
+    "rss_delta_mb": 281.5,
+    "peak_rss_mb": 752.6,
+    "vocab_size": 40812,
+    "lsa_explained_variance": 0.1064
+  },
+  "sbert_raw": {
+    "seconds": 120.286,
+    "rss_delta_mb": 641.8,
+    "peak_rss_mb": 1183.7,
+    "device": "mps:0",
+    "max_seq_length": 256
+  },
+  "tfidf_lsa_cleaned": {
+    "seconds": 2.544,
+    "rss_delta_mb": 206.5,
+    "peak_rss_mb": 1426.5,
+    "vocab_size": 28459,
+    "lsa_explained_variance": 0.1063
+  },
+  "sbert_cleaned": {
+    "seconds": 89.042,
+    "rss_delta_mb": -837.1,
+    "peak_rss_mb": 1524.2,
+    "device": "mps:0",
+    "max_seq_length": 256
+  }
+}

@@ -1,0 +1,849 @@
+[
+  {
+    "cluster": 0,
+    "size": 812,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "game",
+      "baseball",
+      "player",
+      "team",
+      "pitcher",
+      "year",
+      "hit",
+      "league",
+      "season",
+      "hitter"
+    ],
+    "summary": [
+      "The final game victory (Bunning's 19th win, if memory serves) kept the Reds from tying for the title; they and the Phils were both 1 game behind the Cards, with the Giants(?) another game back.",
+      "Then there are guys like Alex Cole, who has a career .363 OBP even though he's never had a batting average over .300 (he did hit .300 in 227 AB in 1990) or hit a single home run.",
+      "Give a team of Roberto Alomar and a team of John Oleruds identical batting stats (which wouldn't be that unreasonable), and even if you don't let Roberto steal a single base, they'll score a lot more than the Oleruds by going first-to-third more often."
+    ],
+    "central_doc_ids": [
+      8825,
+      10216,
+      13540,
+      1206,
+      5586
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.945
+      },
+      {
+        "topic": "rec.sport.hockey",
+        "share": 0.042
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.004
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "size": 518,
+    "empty_post_share": 1.0,
+    "keywords": [
+      "(empty after cleaning)"
+    ],
+    "summary": [],
+    "central_doc_ids": [
+      12,
+      13268,
+      13234,
+      13231,
+      13227
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.autos",
+        "share": 0.102
+      },
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.073
+      },
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.069
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "size": 947,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "sale",
+      "price",
+      "shipping",
+      "offer",
+      "sell",
+      "mail",
+      "condition",
+      "interested",
+      "asking",
+      "email"
+    ],
+    "summary": [
+      "Since I really need the money, I will sell it to the person who gives me the highest offer, and I WILL ACCEPT THE BEST OFFER if not $750.",
+      "I need to sell this NOW, so if you don't agree with the price, make an offer, but within reason.",
+      "I am NOW willing to sell the pieces separately, but I will wait to sell until they are all accounted for (at least CDTV and Keyboard Kit) I will sell the monitor separately."
+    ],
+    "central_doc_ids": [
+      12396,
+      1816,
+      9980,
+      12684,
+      7514
+    ],
+    "top_topics": [
+      {
+        "topic": "misc.forsale",
+        "share": 0.647
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.099
+      },
+      {
+        "topic": "sci.electronics",
+        "share": 0.08
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "size": 1297,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "space",
+      "nasa",
+      "orbit",
+      "mail",
+      "year",
+      "earth",
+      "science",
+      "mission",
+      "address",
+      "shuttle"
+    ],
+    "summary": [
+      "Introduction Viewing Images Online Archives NASA Ames NASA Astrophysics Data System NASA Jet Propulsion Lab (Mission Information and Images) NASA Langley (Technical Reports) NASA Spacelink National Space Science Data Center Space Telescope Science Institute Electronic Info.",
+      "8 Contacting NASA, ESA, and other space agencies/companies NASA Centers / Arianespace / ESA / NASDA / Soyuzkarta / Space Camp / Space Commerce Corporation / Spacehab / SPOT Image Other commercial space businesses",
+      "# Server, IP # Contents # Directories ames.arc.nasa.gov Spacecraf data and news,images,NASA data, 128.102.18.3 Spacelink texts,VICAR software,FAQ /pub/SPACE arp.anu.edu.au Images 130.56.4.90 /pub/images/nasa"
+    ],
+    "central_doc_ids": [
+      1937,
+      12399,
+      2544,
+      9288,
+      7208
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.space",
+        "share": 0.483
+      },
+      {
+        "topic": "comp.graphics",
+        "share": 0.094
+      },
+      {
+        "topic": "comp.windows.x",
+        "share": 0.043
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "size": 666,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "fbi",
+      "koresh",
+      "batf",
+      "compound",
+      "did",
+      "waco",
+      "government",
+      "evidence",
+      "child",
+      "agent"
+    ],
+    "summary": [
+      "The FBI said he had had no such plans (and they had the place bugged), Koresh's attorney said the same thing, and the survivors claimed that the fire was started by goverment agents.",
+      "In terms of the gas masks themselves, I learned yesterday -- I did not ask this fact question before -- that the gas was supposed to stay active in the compound longer than the gas masks themselves were to work.",
+      "This weekend I was briefed by Attorney General Reno on an operation prepared by the FBI, designed to increase pressure on Koresh and persuade those in the compound to surrender peacefully."
+    ],
+    "central_doc_ids": [
+      3193,
+      1335,
+      7596,
+      16196,
+      13585
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.guns",
+        "share": 0.52
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.219
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.095
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "size": 887,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "car",
+      "engine",
+      "mile",
+      "year",
+      "bike",
+      "ford",
+      "price",
+      "dealer",
+      "honda",
+      "look"
+    ],
+    "summary": [
+      "Yes, it's small, but you're buying it as a second car, I hope, so you don't need the cargo room of a big car.",
+      "Leather and the keyless entry system weren't available when I got the car so I can't comment on them (I got the car before it was officially announced).",
+      "And the Probe is definitely not a people-mover car or an econo-box car!"
+    ],
+    "central_doc_ids": [
+      357,
+      15213,
+      11438,
+      16843,
+      2591
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.autos",
+        "share": 0.629
+      },
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.234
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.067
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "size": 1077,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "card",
+      "mhz",
+      "video",
+      "monitor",
+      "speed",
+      "mb",
+      "bit",
+      "thanks",
+      "bus",
+      "dx"
+    ],
+    "summary": [
+      "386DX 25Mhz (DTK motherboard Intel microprocessor) 128k internal cache 4 megs Ram 89 meg Harddrive (IDE controller) 1.2 meg floppy drive 1.44 meg floppy drive 2 serial ports 1 parallel port Samsung VGA monitor VGA graphics card 101 key keyboard 2400 baud internal modem",
+      "I would like to get information about : - the refresh rates the various cards provide; - quality of windows drivers; - standard vga performance (non-Windows stuff).",
+      "I'll be buying an S3 card 'cos they're fast enough, I have X11 drivers for them and it'll have 2MB VRAM just like a Weitek 9000 card."
+    ],
+    "central_doc_ids": [
+      4648,
+      7296,
+      15022,
+      10695,
+      8815
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.sys.ibm.pc.hardware",
+        "share": 0.328
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.266
+      },
+      {
+        "topic": "comp.graphics",
+        "share": 0.122
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "size": 782,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "israel",
+      "arab",
+      "israeli",
+      "jew",
+      "muslim",
+      "war",
+      "armenian",
+      "turkish",
+      "jewish",
+      "government"
+    ],
+    "summary": [
+      "Today, x-Soviet Armenian government rejects the right of Turks and Kurds to return to their Muslim lands occupied by x-Soviet Armenia.",
+      "1990: Israeli police protect Israeli worshipers CONDEMNED against Arab mob, 18 anti-Jewish rioters killed 27.",
+      "x-Soviet Armenian government must pay for their crime of genocide against the Muslims by admitting to the crime and making reparations to the Turks and Kurds."
+    ],
+    "central_doc_ids": [
+      10456,
+      17995,
+      8578,
+      5726,
+      18384
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.mideast",
+        "share": 0.88
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.054
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.017
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "size": 857,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "game",
+      "team",
+      "hockey",
+      "playoff",
+      "player",
+      "play",
+      "nhl",
+      "season",
+      "goal",
+      "year"
+    ],
+    "summary": [
+      "We're getting the Sabres-Bruins as the replacement game (and probably so are you) while the Devils-Penguins game is played on SCNY and the Islanders-Caps are the overflow game on the SCA (SCNY Plus).",
+      "If the Sabres-Bruins ends early then we'll go to the Devils-Penguins game (assuming that ESPN follows their previous patterns; we got the last minute of the Islanders-Rangers and all of the overtime two weeks ago).",
+      "The OT game winner came from Dimitri Yushkevich, just his 5th of the season and his first game winner."
+    ],
+    "central_doc_ids": [
+      13779,
+      12658,
+      17027,
+      370,
+      11114
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.sport.hockey",
+        "share": 0.95
+      },
+      {
+        "topic": "rec.sport.baseball",
+        "share": 0.047
+      },
+      {
+        "topic": "misc.forsale",
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "size": 1454,
+    "empty_post_share": 0.065,
+    "keywords": [
+      "post",
+      "read",
+      "did",
+      "article",
+      "question",
+      "posting",
+      "mr",
+      "year",
+      "deleted",
+      "guy"
+    ],
+    "summary": [
+      "Sorry for the repeat posts: I thought I was posting to the newsgroup on which this appeared.",
+      "->I addressed most of the key issues in this very long (284 lines) post ->by Dean Kaflowitz in two posts yesterday.",
+      "The first was made into the ->title post of a new thread, \"Is Dean Kaflowitz terminally irony-impaired?\" ->and the second, more serious one appeared along the thread ->\"A Chaney Post, and a Challenge, reissued and revised\""
+    ],
+    "central_doc_ids": [
+      11393,
+      2609,
+      10329,
+      3760,
+      6383
+    ],
+    "top_topics": [
+      {
+        "topic": "alt.atheism",
+        "share": 0.101
+      },
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.095
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.08
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "size": 1653,
+    "empty_post_share": 0.001,
+    "keywords": [
+      "window",
+      "file",
+      "program",
+      "thanks",
+      "using",
+      "help",
+      "graphic",
+      "code",
+      "application",
+      "image"
+    ],
+    "summary": [
+      "I would be grateful to anyone who knows about an X-windows application that would emulate HP 2623A graphics in a manner similar to the way TEK graphics windows are implemented in xterm.",
+      "If a X-window package exists, that runs om PC, DOS (and maybe MS-windows) I would be very happy to hear about it.",
+      "This translates Windows source to a Unix executable that can switch off between a Windows or Quasi-Motif look and feel at runtime."
+    ],
+    "central_doc_ids": [
+      3664,
+      10129,
+      12518,
+      11463,
+      4143
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.windows.x",
+        "share": 0.437
+      },
+      {
+        "topic": "comp.graphics",
+        "share": 0.314
+      },
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.177
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "size": 787,
+    "empty_post_share": 0.003,
+    "keywords": [
+      "problem",
+      "window",
+      "do",
+      "file",
+      "disk",
+      "using",
+      "drive",
+      "running",
+      "memory",
+      "help"
+    ],
+    "summary": [
+      "Must be bad, ok pull off PROGMAN.EXE from a backup tape, start windows, get the windows title screen, windows background, DOS with the same error.",
+      "I have a 486/50 (Amy) with 4 meg of RAM, 120 meg HD, SVGA, running under DOS 5.0, no special memory managers or stuff, just the basic Windows 3.1 A 12 meg permanent swap file using 32-bit Access.",
+      "I am having a really bothersome problem using the MSDOS prompt in Windows 3.1 to open a dos box."
+    ],
+    "central_doc_ids": [
+      5953,
+      8716,
+      6542,
+      4113,
+      6827
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.os.ms-windows.misc",
+        "share": 0.362
+      },
+      {
+        "topic": "comp.sys.ibm.pc.hardware",
+        "share": 0.202
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.189
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "size": 1109,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "gun",
+      "law",
+      "government",
+      "state",
+      "crime",
+      "mean",
+      "year",
+      "weapon",
+      "firearm",
+      "american"
+    ],
+    "summary": [
+      "They ignore the fact that areas with the strictest gun control (NYC,DC) have the worst crime and areas with little gun control (VT,NH,ID) have very little crime in comparison.",
+      "This action comes as local, state and federal law enforcement officials continue their assault on the Branch Davidian compound--an assault which has already resulted in the death of one two year old child at the hands of federal agents.",
+      "These figures are even more encouraging when you consider the number of crimes that never occur because of the presence of a gun in the hands of a law-abiding private citizen."
+    ],
+    "central_doc_ids": [
+      5834,
+      6508,
+      7626,
+      4992,
+      6846
+    ],
+    "top_topics": [
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.332
+      },
+      {
+        "topic": "talk.politics.guns",
+        "share": 0.311
+      },
+      {
+        "topic": "sci.crypt",
+        "share": 0.076
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "size": 647,
+    "empty_post_share": 0.002,
+    "keywords": [
+      "bike",
+      "ride",
+      "riding",
+      "car",
+      "road",
+      "motorcycle",
+      "dod",
+      "rider",
+      "wheel",
+      "speed"
+    ],
+    "summary": [
+      "(My first bike was 13 years old when I bought it so I went on my friend's advice instead.) Also look at the bikes that you see people riding or that are parked on the street.",
+      "Was sunny today for the first time in a week, took my bike out for a spin down to the local salvage yard/bike shop...",
+      "Dealers in the Boston area, at least when I was shopping, were very nice about letting you look around their showrooms and quoting prices for bikes that weren't the latest models (hence cheaper), although I ended up buying both bikes in private sales."
+    ],
+    "central_doc_ids": [
+      4235,
+      6495,
+      1744,
+      13947,
+      8565
+    ],
+    "top_topics": [
+      {
+        "topic": "rec.motorcycles",
+        "share": 0.731
+      },
+      {
+        "topic": "rec.autos",
+        "share": 0.195
+      },
+      {
+        "topic": "sci.space",
+        "share": 0.019
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "size": 868,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "doctor",
+      "patient",
+      "medical",
+      "disease",
+      "treatment",
+      "cause",
+      "medicine",
+      "effect",
+      "problem",
+      "drug"
+    ],
+    "summary": [
+      "He deals with critical care patients where fungal infection(systemic) is a real problem and just because he tries to keep *good* bacteria in his patients does not mean that all physicians do this.",
+      "Funny, I thought it meant \"one who fraudulently misrepresents his ability and experience in the diagnosis and treatment of disease or the effects to be achieved by the treatment he offers\" (Dorland's 27th).",
+      "Of course, the $60,000 question is whether a person who is immune compromised (as tests showed I was from over 5 years of antibiotics, nutritionally-deficiencies because of the stress of infections and allergies, etc.), can develop excessive yeast colonization somewhere in the body."
+    ],
+    "central_doc_ids": [
+      18406,
+      9607,
+      3635,
+      2423,
+      7647
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.med",
+        "share": 0.865
+      },
+      {
+        "topic": "talk.politics.misc",
+        "share": 0.033
+      },
+      {
+        "topic": "sci.space",
+        "share": 0.02
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "size": 1039,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "god",
+      "jesus",
+      "christian",
+      "bible",
+      "christ",
+      "church",
+      "sin",
+      "word",
+      "believe",
+      "did"
+    ],
+    "summary": [
+      "Remember that \"there is one God and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all men--the testimony given in its proper time.\" (1 Timothy 2:5-6.",
+      "Remember the rich young man who comes up to Jesus and asks what he can do to enter the Kingdom, Jesus says follow the commandments.",
+      "However, as only some are saved - and those who are saved are saved by the grace of God, \"not by works, lest any man should boast\" - the others are damned because of their obstinacy in refusing to heed the call of God."
+    ],
+    "central_doc_ids": [
+      3529,
+      2488,
+      5118,
+      4398,
+      568
+    ],
+    "top_topics": [
+      {
+        "topic": "soc.religion.christian",
+        "share": 0.643
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.221
+      },
+      {
+        "topic": "alt.atheism",
+        "share": 0.104
+      }
+    ]
+  },
+  {
+    "cluster": 16,
+    "size": 760,
+    "empty_post_share": 0.003,
+    "keywords": [
+      "god",
+      "religion",
+      "atheist",
+      "belief",
+      "believe",
+      "christian",
+      "argument",
+      "point",
+      "religious",
+      "atheism"
+    ],
+    "summary": [
+      "Some atheists simply say \"I don't believe in any god\" rather than my position: \"I believe that no god(s) exist.\" For the weak atheist, the is no atheism to disbelieve, because they don't actively believe in atheism.",
+      "Some atheists believe in the non-existence of all Gods; others limit their atheism to specific Gods, such as the Christian God, rather than making flat-out denials.",
+      "Many atheists feel that the idea of God as presented by the major religions is essentially self-contradictory, and that it is logically impossible that such a God could exist."
+    ],
+    "central_doc_ids": [
+      12959,
+      12265,
+      5648,
+      9109,
+      692
+    ],
+    "top_topics": [
+      {
+        "topic": "alt.atheism",
+        "share": 0.445
+      },
+      {
+        "topic": "soc.religion.christian",
+        "share": 0.233
+      },
+      {
+        "topic": "talk.religion.misc",
+        "share": 0.199
+      }
+    ]
+  },
+  {
+    "cluster": 17,
+    "size": 982,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "circuit",
+      "power",
+      "work",
+      "radio",
+      "need",
+      "signal",
+      "light",
+      "voltage",
+      "line",
+      "problem"
+    ],
+    "summary": [
+      "Several years back one of the radar detectors manufacturers, in defiance to Virginia's law against radar detectors, passed out thousands of fake cardboard radar detectors at truck stops near the Virginia State lines.",
+      "BTW - the carrier frequency is 40 KHz, and each different TV/VCR/cable box/stereo manufacturer uses a unique pulse scheme to perform each different function on their equipment.",
+      "In the absence of open standards, a monitor which really is `low radiation' (and costs 500 dollars more) can't compete against a monitor which just claims to be `low radiation' (and whose only extra cost of production is the pretty blue sticker on the box)."
+    ],
+    "central_doc_ids": [
+      11806,
+      10579,
+      7488,
+      12755,
+      9639
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.electronics",
+        "share": 0.493
+      },
+      {
+        "topic": "rec.autos",
+        "share": 0.076
+      },
+      {
+        "topic": "sci.space",
+        "share": 0.075
+      }
+    ]
+  },
+  {
+    "cluster": 18,
+    "size": 1020,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "drive",
+      "thanks",
+      "card",
+      "driver",
+      "work",
+      "port",
+      "scsi",
+      "modem",
+      "pc",
+      "mac"
+    ],
+    "summary": [
+      "* To use a SCSI tape drive with the 1542, you need software that knows how to talk to a SCSI tape drive.",
+      "* To connect a CDROM drive to the 1542, you need a SCSI CDROM drive and some drivers.",
+      "On the other hand, the tape drive didn't work well attached to the 1542 floppy controller, but it did work when attached to a different controller; this could be an indication of a hardware problem on my 1542."
+    ],
+    "central_doc_ids": [
+      5797,
+      2497,
+      6120,
+      6213,
+      8027
+    ],
+    "top_topics": [
+      {
+        "topic": "comp.sys.ibm.pc.hardware",
+        "share": 0.328
+      },
+      {
+        "topic": "comp.sys.mac.hardware",
+        "share": 0.249
+      },
+      {
+        "topic": "sci.electronics",
+        "share": 0.147
+      }
+    ]
+  },
+  {
+    "cluster": 19,
+    "size": 684,
+    "empty_post_share": 0.0,
+    "keywords": [
+      "key",
+      "clipper",
+      "encryption",
+      "chip",
+      "government",
+      "nsa",
+      "secure",
+      "algorithm",
+      "security",
+      "escrow"
+    ],
+    "summary": [
+      "the Skipjack encryption algorithm F, an 80-bit family key that is common to all chips N, a 30-bit serial number U, an 80-bit secret key that unlocks all messages encrypted with the chip",
+      "The Clipper Chip contains a classified 64-bit block encryption algorithm called \"Skipjack.\" The algorithm uses 80 bit keys (compared with 56 for the DES) and has 32 rounds of scrambling (compared with 16 for the DES).",
+      "At the heart of the plan is a new tamper-proof encryption chip called the \"Clipper Chip\" together with a split-key approach to escrowing keys."
+    ],
+    "central_doc_ids": [
+      18298,
+      4766,
+      1730,
+      16917,
+      954
+    ],
+    "top_topics": [
+      {
+        "topic": "sci.crypt",
+        "share": 0.904
+      },
+      {
+        "topic": "sci.electronics",
+        "share": 0.035
+      },
+      {
+        "topic": "talk.politics.guns",
+        "share": 0.016
+      }
+    ]
+  }
+]

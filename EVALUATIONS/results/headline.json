@@ -1,0 +1,69 @@
+{
+  "sbert/kmeans": {
+    "nmi": "0.505 \u00b1 0.010",
+    "ari": "0.341 \u00b1 0.018",
+    "pair_f1": "0.376 \u00b1 0.017",
+    "purity": "0.520 \u00b1 0.015",
+    "silhouette": "0.078 \u00b1 0.002",
+    "precision_at_10": "0.646"
+  },
+  "sbert/ward": {
+    "nmi": "0.505 \u00b1 0.000",
+    "ari": "0.310 \u00b1 0.000",
+    "pair_f1": "0.350 \u00b1 0.000",
+    "purity": "0.518 \u00b1 0.000",
+    "silhouette": "0.054 \u00b1 0.000",
+    "precision_at_10": "0.646"
+  },
+  "tfidf_lsa/kmeans": {
+    "nmi": "0.404 \u00b1 0.026",
+    "ari": "0.201 \u00b1 0.013",
+    "pair_f1": "0.250 \u00b1 0.011",
+    "purity": "0.424 \u00b1 0.029",
+    "silhouette": "0.088 \u00b1 0.004",
+    "precision_at_10": "0.498"
+  },
+  "tfidf_lsa/ward": {
+    "nmi": "0.345 \u00b1 0.000",
+    "ari": "0.107 \u00b1 0.000",
+    "pair_f1": "0.170 \u00b1 0.000",
+    "purity": "0.341 \u00b1 0.000",
+    "silhouette": "0.037 \u00b1 0.000",
+    "precision_at_10": "0.498"
+  },
+  "embed_time_ratio_sbert_over_tfidf_cleaned": 35.0,
+  "selected_k": {
+    "tfidf_lsa_raw": {
+      "elbow": 18,
+      "silhouette_kmeans": 40,
+      "silhouette_ward": 40,
+      "ward_merge_gap": 5,
+      "kmeans": 40,
+      "ward": 5
+    },
+    "tfidf_lsa_cleaned": {
+      "elbow": 23,
+      "silhouette_kmeans": 40,
+      "silhouette_ward": 38,
+      "ward_merge_gap": 9,
+      "kmeans": 40,
+      "ward": 9
+    },
+    "sbert_raw": {
+      "elbow": 20,
+      "silhouette_kmeans": 12,
+      "silhouette_ward": 10,
+      "ward_merge_gap": 5,
+      "kmeans": 12,
+      "ward": 5
+    },
+    "sbert_cleaned": {
+      "elbow": 17,
+      "silhouette_kmeans": 31,
+      "silhouette_ward": 6,
+      "ward_merge_gap": 6,
+      "kmeans": 31,
+      "ward": 6
+    }
+  }
+}

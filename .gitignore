@@ -1,0 +1,15 @@
+# large / regenerable data
+DATA/processed/
+DATA/embeddings/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

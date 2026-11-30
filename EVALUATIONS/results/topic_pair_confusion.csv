@@ -1,0 +1,17 @@
+representation,text,algorithm,pair,type,same_cluster_rate
+sbert,cleaned,kmeans,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.2789
+sbert,cleaned,kmeans,misc.forsale vs soc.religion.christian,far,0.005
+sbert,cleaned,ward,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.3322
+sbert,cleaned,ward,misc.forsale vs soc.religion.christian,far,0.0118
+sbert,raw,kmeans,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.2503
+sbert,raw,kmeans,misc.forsale vs soc.religion.christian,far,0.0039
+sbert,raw,ward,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.3747
+sbert,raw,ward,misc.forsale vs soc.religion.christian,far,0.0147
+tfidf_lsa,cleaned,kmeans,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.2969
+tfidf_lsa,cleaned,kmeans,misc.forsale vs soc.religion.christian,far,0.0212
+tfidf_lsa,cleaned,ward,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.3008
+tfidf_lsa,cleaned,ward,misc.forsale vs soc.religion.christian,far,0.0398
+tfidf_lsa,raw,kmeans,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.2613
+tfidf_lsa,raw,kmeans,misc.forsale vs soc.religion.christian,far,0.0128
+tfidf_lsa,raw,ward,comp.sys.ibm.pc.hardware vs comp.sys.mac.hardware,close,0.3412
+tfidf_lsa,raw,ward,misc.forsale vs soc.religion.christian,far,0.0353

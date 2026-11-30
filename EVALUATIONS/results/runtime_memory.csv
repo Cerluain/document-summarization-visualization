@@ -1,0 +1,5 @@
+representation,text,embed_seconds,embed_peak_rss_mb,kmeans_k20_seconds_mean,ward_linkage_seconds,ward_peak_rss_mb,dim
+tfidf_lsa,raw,5.544,752.6,0.15200000000000002,12.266,2912.6,100
+tfidf_lsa,cleaned,2.544,1426.5,0.15740000000000004,12.013,3319.8,100
+sbert,raw,120.286,1183.7,0.45299999999999996,29.445,3322.6,384
+sbert,cleaned,89.042,1524.2,0.5016,29.183,3322.6,384
